@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
-  <img src="assets/hero-wide-light.svg" width="100%" alt="Cheng Zhang (张骋), Computer Science at the University of Auckland. Line drawing of the 74000M VEX robot.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/robot-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/robot-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-wide-dark.svg">
+  <img src="assets/robot-wide-light.svg" width="100%" alt="Cheng Zhang (张骋), Computer Science at the University of Auckland. Line drawing of the 74000M VEX robot.">
 </picture>
 
 Hey, I'm Cheng. VEX robotics got me hooked on building stuff, and I've been tinkering ever since. Now I'm studying CS in Auckland, so it's more code and fewer screws, with some quant stuff on the side.
@@ -17,10 +17,10 @@ Hey, I'm Cheng. VEX robotics got me hooked on building stuff, and I've been tink
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-wide-dark.svg">
-  <img src="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-wide-light.svg" width="100%" alt="Live crypto ticker with hourly BTC candles and volume.">
+  <img src="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-wide-light.svg" width="100%" alt="Crypto ticker with one-second BTC candles and volume, replayed second by second.">
 </picture>
 
-Real prices, redrawn every hour. Hollow candles went up, solid ones went down.
+One-second BTC candles, replayed at real speed. It grabs a fresh batch every hour. Hollow candles went up, solid ones went down.
 
 ### Can an AI read candles?
 
