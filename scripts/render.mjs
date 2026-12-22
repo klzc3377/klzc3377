@@ -124,7 +124,7 @@ if (!data) { console.log('No market data this time, keeping the old picture.'); 
 fs.mkdirSync(out, { recursive: true })
 for (const [ln, l] of Object.entries(LAYOUTS)) for (const [tn, t] of Object.entries(THEMES)) {
   const svg = panel(data, l, t); if (/NaN|undefined|Infinity/.test(svg)) throw new Error('broken drawing')
-  fs.writeFileSync(path.join(out, `market-${ln}-${tn}.svg`), svg)
-  console.log(`market-${ln}-${tn}.svg`, (svg.length / 1024).toFixed(0) + ' KB')
+  fs.writeFileSync(path.join(out, `btc-1s-${ln}-${tn}.svg`), svg)
+  console.log(`btc-1s-${ln}-${tn}.svg`, (svg.length / 1024).toFixed(0) + ' KB')
 }
 console.log('source', data.name)

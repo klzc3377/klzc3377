@@ -14,10 +14,10 @@ Hey, I'm Cheng. VEX robotics got me hooked on building stuff, and I've been tink
 ### What the market is up to
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-wide-dark.svg">
-  <img src="https://raw.githubusercontent.com/klzc3377/klzc3377/output/market-wide-light.svg" width="100%" alt="Crypto ticker with one-second BTC candles and volume, replayed second by second.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/btc-1s-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/btc-1s-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klzc3377/klzc3377/output/btc-1s-wide-dark.svg">
+  <img src="https://raw.githubusercontent.com/klzc3377/klzc3377/output/btc-1s-wide-light.svg" width="100%" alt="Crypto ticker with one-second BTC candles and volume, replayed second by second.">
 </picture>
 
 One-second BTC candles, replayed at real speed. It grabs a fresh batch every hour. Hollow candles went up, solid ones went down.
